@@ -1,0 +1,33 @@
+# Sensitive files
+.env
+.env.local
+*.key
+*.pem
+routing_token.json
+embed-log.jsonl
+embed-manifest.json
+vector_db/
+
+# Node/Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Docker
+.dockerignore
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
